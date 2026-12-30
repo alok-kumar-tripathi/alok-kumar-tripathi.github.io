@@ -272,7 +272,7 @@ let PUBS=[
  {"y": 2021, "type": "review", "t": "Ionic liquid-based solid electrolytes (ionogels) for application in rechargeable lithium battery", "a": "A. K. Tripathi", "j": "Materials Today Energy", "v": "20 (2021) 100643", "doi": "10.1016/j.mtener.2021.100643", "s": ""},
  {"y": 2019, "type": "exp", "t": "Development of gel polymer electrolyte based on LiTFSI and EMIMFSI for application in rechargeable lithium metal battery with GO-LFP and NCA cathodes", "a": "L. Balo, H. Gupta, S. K. Singh, V. K. Singh, A. K. Tripathi, N. Srivastava, R. K. Tiwari, R. Mishra, D. Meghnani, R. K. Singh", "j": "Journal of Solid State Electrochemistry", "v": "23 (2019) 2507-2518", "doi": "10.1007/s10008-019-04321-6", "s": ""},
  {"y": 2019, "type": "chapter", "t": "Application of Ionic Liquids as a Green Material in Electrochemical Devices", "a": "A. K. Tripathi, R. K. Singh", "j": "Industrial Applications of Green Solvents – Vol. II, Materials Research Forum", "v": "pp. 106–147 (2019)", "doi": "10.21741/9781644900314-6", "s": ""},
- {"y": 2018, "type": "exp", "t": "Development of Polymer Electrolyte and Cathode Material for Li-Batteries", "a": "H. Gupta, S. K. Singh, V. K. Singh, A. K. Tripathi, N. Srivastava, R. K. Tiwari, R. Mishra, D. Meghnani, R. K. Singh", "j": "Journal of The Electrochemical Society", "v": "166 (2018) A5187-A5192", "doi": "10.1149/2.0331903jes", "s": ""},
+ {"y": 2019, "type": "exp", "t": "Development of Polymer Electrolyte and Cathode Material for Li-Batteries", "a": "H. Gupta, S. K. Singh, V. K. Singh, A. K. Tripathi, N. Srivastava, R. K. Tiwari, R. Mishra, D. Meghnani, R. K. Singh", "j": "Journal of The Electrochemical Society", "v": "166 (2019) A5187–A5192", "doi": "10.1149/2.0331903jes", "s": ""},
  {"y": 2018, "type": "exp", "t": "Improved electrochemical performance of EMIMFSI ionic liquid based gel polymer electrolyte with temperature for rechargeable lithium battery", "a": "S. K. Singh, Shalu, L. Balo, H. Gupta, V. K. Singh, A. K. Tripathi, Y. L. Verma, R. K. Singh", "j": "Energy", "v": "150 (2018) 890–900", "doi": "10.1016/j.energy.2018.03.024", "s": ""},
  {"y": 2018, "type": "exp", "t": "Electrochemical characterization of ionic liquid based gel polymer electrolyte for lithium battery application", "a": "S. K. Singh, H. Gupta, L. Balo, Shalu, V. K. Singh, A. K. Tripathi, Y. L. Verma, R. K. Singh", "j": "Ionics", "v": "24 (2018) 1895–1906", "doi": "10.1007/s11581-018-2458-x", "s": ""},
  {"y": 2018, "type": "exp", "t": "Electrochemical investigations of Na0.7CoO2 cathode with PEO-NaTFSI-BMIMTFSI electrolyte as promising material for Na-rechargeable battery", "a": "V. K. Singh, S. K. Singh, H. Gupta, Shalu, L. Balo, A. K. Tripathi, Y. L. Verma, R. K. Singh", "j": "Journal of Solid State Electrochemistry", "v": "22 (2018) 1909–1919", "doi": "10.1007/s10008-018-3891-5", "s": ""},
@@ -324,6 +324,8 @@ function fill(p){const b=BASE.get((p.doi||"").toLowerCase());if(!b)return p;
   if(!p.v||/^\d+ \(\d{4}\)$/.test(p.v)||/^\(?\d{4}\)?$/.test(p.v))p.v=b.v;
   if(!p.a||/et al/i.test(p.a))p.a=b.a;
   if(b.type==="review"||b.type==="chapter"){p.type=b.type;p.t=p.t.replace(/ \(book chapter\)$/i,"")}
+  /* issue year is 2019; the Sheet row still has the online-first year */
+  if(b.doi==="10.1149/2.0331903jes"){p.y=b.y;p.v=b.v}
   return p}
 const LABEL={comp:"Computational",exp:"Experimental",both:"Experimental + DFT",review:"Review",chapter:"Book chapter"};
 const FIRST=8;let openAll=false;
@@ -332,7 +334,6 @@ const chem=s=>esc(s).replace(/Na0\.7CoO2/g,"Na<sub>0.7</sub>CoO<sub>2</sub>").re
   .replace(/SrCeO3/g,"SrCeO<sub>3</sub>").replace(/LiClO4/g,"LiClO<sub>4</sub>").replace(/PF6/g,"PF<sub>6</sub>").replace(/La3\+/g,"La<sup>3+</sup>");
 const me=s=>esc(s).replace(/A\. K\. Tripathi/g,"<b>A. K. Tripathi</b>");
 let filter="all";
-try{const s=localStorage.getItem("pubFilter");if(s)filter=s}catch(e){}
 const list=document.getElementById("pubs"),q=document.getElementById("q"),count=document.getElementById("count");
 const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const cite=p=>`${p.a}, ${p.t}, ${p.j} ${p.v}${p.doi?", https://doi.org/"+p.doi:""}.`;
@@ -354,7 +355,7 @@ function render(){
   document.getElementById("pubsum").textContent=`${PUBS.length} publications since 2015, ${lead} as first author, including ${solo} as sole author.`;
   document.querySelectorAll(".seg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===filter));
 }
-document.querySelector(".seg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;filter=b.dataset.f;try{localStorage.setItem("pubFilter",filter)}catch(e){}render()});
+document.querySelector(".seg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;filter=b.dataset.f;render()});
 q.addEventListener("input",render);
 document.getElementById("showall").addEventListener("click",()=>{openAll=true;render()});
 const toast=document.getElementById("toast");let tt;
@@ -394,8 +395,8 @@ async function loadSheet(){
     const [p,n]=await Promise.all([loadTab("Publications"),loadTab("News")]);
     const pubs=p.filter(r=>r.title).map(r=>({y:parseInt(r.year)||"",type:(/exp/i.test(r.type)&&/dft|theo|comp/i.test(r.type))?"both":/exp/i.test(r.type)?"exp":"comp",t:r.title,a:r.authors,
       j:r.journal,v:r["volume/pages"]||"",doi:(r.doi||"").replace(/^https?:\/\/(dx\.)?doi\.org\//,""),s:r.summary}))
-      .sort((a,b)=>(b.y||0)-(a.y||0));
-    if(pubs.length){PUBS=pubs.map(fill);render()}
+      .map(fill).sort((a,b)=>(b.y||0)-(a.y||0));
+    if(pubs.length){PUBS=pubs;render()}
     NEWS=n.map(r=>({d:r.date,t:r.text,l:r.link}));renderNews();
   }catch(e){/* Sheet not reachable: backup copy stays on screen */}
 }
