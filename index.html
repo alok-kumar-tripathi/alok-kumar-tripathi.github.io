@@ -8,15 +8,25 @@
 <meta property="og:type" content="profile">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="description" content="Dr Alok Kumar Tripathi, Assistant Professor of Physics, Ramjas College, University of Delhi. Computational materials science for battery electrolytes.">
-<title>Alok Kumar Tripathi</title>
+<title>Dr Alok Kumar Tripathi | Physics, Ramjas College, University of Delhi</title>
+<link rel="canonical" href="https://alok-kumar-tripathi.github.io/">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='12' fill='%2316202e'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23fff'%3EAT%3C/text%3E%3C/svg%3E">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Alok Kumar Tripathi","honorificPrefix":"Dr","jobTitle":"Assistant Professor of Physics",
+"url":"https://alok-kumar-tripathi.github.io/",
+"worksFor":{"@type":"CollegeOrUniversity","name":"Ramjas College, University of Delhi"},
+"alumniOf":{"@type":"CollegeOrUniversity","name":"Banaras Hindu University"},
+"knowsAbout":["Polymer electrolytes","Molecular dynamics","Density functional theory","Lithium batteries","Sodium batteries","Ionogels"],
+"sameAs":["https://orcid.org/0000-0002-2019-2033","https://scholar.google.com/citations?user=6AO-iisAAAAJ"]}
+</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Literata:opsz,wght@7..72,400;7..72,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
 <style>
-/* Layout: single reading column, sticky section nav, MD-style ion-hopping canvas under the name */
+/* Layout: single reading column, sticky section nav */
 :root{
   --bg:#f5f6f8; --surface:#ffffff; --ink:#16202e; --muted:#5a6578; --line:#dde1e8;
   --li:#b0163c;      /* lithium flame-test crimson */
-  --na:#c98a12;      /* sodium D-line amber */
+  --na:#8a5c00;      /* sodium D-line amber */
   --chip:#eceef3;
   --f-display:"Literata", Georgia, "Times New Roman", serif;
   --f-body:"IBM Plex Sans", system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -54,15 +64,9 @@ header{display:flex;flex-direction:column;gap:14px}
   padding:6px 12px;border-radius:999px;background:var(--surface)}
 .links a:hover{border-color:var(--li);color:var(--li)}
 
-.sim{position:relative;border:1px solid var(--line);border-radius:10px;background:var(--surface);overflow:hidden}
-.sim canvas{display:block;width:100%;height:150px}
-.sim figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px 16px;padding:8px 12px;border-top:1px solid var(--line);
-  font-family:var(--f-mono);font-size:.72rem;color:var(--muted)}
-.key{display:inline-flex;align-items:center;gap:6px}
-.dot{width:8px;height:8px;border-radius:50%;display:inline-block}
 
 nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);
-  display:flex;gap:4px;overflow-x:auto;margin-block:-32px -24px;padding-block:8px}
+  display:flex;gap:4px;overflow-x:auto;margin-block:-28px -24px;padding-block:8px}
 nav a{font-size:.88rem;color:var(--muted);text-decoration:none;padding:6px 10px;border-radius:6px;white-space:nowrap}
 nav a:hover,nav a.on{color:var(--ink);background:var(--chip)}
 
@@ -74,7 +78,7 @@ section{display:flex;flex-direction:column;gap:18px;scroll-margin-top:64px}
 .tools{font-family:var(--f-mono);font-size:.8rem;color:var(--muted)}
 
 .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
-.seg{display:inline-flex;background:var(--chip);border-radius:8px;padding:3px;gap:2px}
+.seg{display:inline-flex;flex-wrap:wrap;max-width:100%;background:var(--chip);border-radius:8px;padding:3px;gap:2px}
 .seg button{font:inherit;font-size:.85rem;border:0;background:transparent;color:var(--muted);padding:6px 12px;border-radius:6px;cursor:pointer}
 .seg button[aria-pressed="true"]{background:var(--surface);color:var(--ink);box-shadow:0 1px 2px rgba(0,0,0,.08)}
 .search{flex:1 1 180px;min-width:0;font:inherit;font-size:.9rem;padding:8px 12px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink)}
@@ -88,19 +92,24 @@ section{display:flex;flex-direction:column;gap:18px;scroll-margin-top:64px}
 .pa{font-size:.86rem;color:var(--muted)}
 .pj{font-size:.88rem}
 .pj em{font-style:italic}
-.tag{font-family:var(--f-mono);font-size:.68rem;letter-spacing:.06em;text-transform:uppercase;padding:2px 7px;border-radius:4px;align-self:flex-start}
+.tag{font-family:var(--f-mono);font-size:.75rem;letter-spacing:.02em;padding:2px 7px;border-radius:4px;align-self:flex-start}
 .tag.comp{color:var(--li);border:1px solid var(--li)}
 .tag.exp{color:var(--muted);border:1px solid var(--line)}
+.tag.review,.tag.chapter{color:var(--ink);border:1px solid var(--muted)}
+.pa b{color:var(--ink);font-weight:600}
+sub{font-size:.72em;line-height:0}sup{font-size:.72em;line-height:0}
+.showall{align-self:flex-start;font:inherit;font-size:.9rem;padding:9px 16px;border:1px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);cursor:pointer}
+.showall:hover{border-color:var(--li);color:var(--li)}
 .tag.both{color:var(--na);border:1px solid var(--na)}
 .acts{display:flex;flex-wrap:wrap;gap:12px;margin-top:4px;font-size:.84rem}
 .acts button{font:inherit;font-size:.84rem;border:0;background:none;color:var(--li);padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
 .empty{color:var(--muted);padding-block:14px}
 .sum{font-size:.9rem;color:var(--muted);max-width:65ch;border-left:2px solid var(--line);padding-left:10px}
-.news{display:flex;flex-direction:column;gap:10px}
+.news{display:flex;flex-direction:column;gap:18px}
 .news ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
-.news li{display:grid;grid-template-columns:5.6rem 1fr;gap:12px;font-size:.93rem}
+.news li{display:grid;grid-template-columns:5.2rem 1fr;gap:4px 14px;align-items:baseline}
 .news li>*{min-width:0}
-.nd{font-family:var(--f-mono);font-size:.8rem;color:var(--muted);font-variant-numeric:tabular-nums;padding-top:2px}
+.nd{font-family:var(--f-mono);font-size:.85rem;color:var(--muted);font-variant-numeric:tabular-nums}
 .collab{font-size:.95rem}
 .more{font-size:.9rem;color:var(--muted)}
 
@@ -110,9 +119,17 @@ section{display:flex;flex-direction:column;gap:18px;scroll-margin-top:64px}
 dl{margin:0;display:flex;flex-direction:column;gap:10px}
 dt{font-weight:500}
 dd{margin:0;font-size:.9rem;color:var(--muted)}
+.diss{list-style:none;margin:0;padding:0;display:flex;flex-direction:column}
+.diss li{border-bottom:1px solid var(--line);padding-block:12px;display:grid;grid-template-columns:4.6rem 1fr;gap:4px 14px}
+.diss li>div{min-width:0;display:flex;flex-direction:column;gap:3px}
+.dm{font-size:.88rem;color:var(--muted)}
 .note{background:var(--surface);border:1px solid var(--line);border-left:3px solid var(--na);border-radius:8px;padding:14px 16px;display:flex;flex-direction:column;gap:6px}
 .note p{font-size:.94rem}
 
+#dissertations{display:none}
+body.sub .wrap>:not(footer){display:none}
+body.sub #dissertations{display:flex;min-height:50vh}
+.hd h1{overflow-wrap:break-word}
 footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padding-top:16px;display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px}
 .toast{position:fixed;left:50%;bottom:calc(20px + env(safe-area-inset-bottom,0px));transform:translateX(-50%);background:var(--ink);color:var(--bg);
   font-size:.85rem;padding:8px 14px;border-radius:8px;z-index:20}
@@ -133,7 +150,6 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
         <p class="role"><strong>Assistant Professor of Physics</strong>, Ramjas College, University of Delhi</p>
       </div>
     </div>
-    <p>I study how ions move through battery electrolytes, using molecular dynamics and density-functional theory to connect local coordination chemistry to transport. The aim is electrolyte design rules for safer lithium and sodium batteries.</p>
     <div class="links">
       <a href="mailto:alokkumartripathi@ramjas.du.ac.in">Email</a>
       <a href="https://orcid.org/0000-0002-2019-2033" target="_blank" rel="noopener">ORCID 0000-0002-2019-2033</a>
@@ -141,57 +157,50 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
     </div>
   </header>
 
-  <figure class="sim" style="margin:0">
-    <canvas id="md" aria-label="Animation of cations hopping between coordination sites on polymer chains"></canvas>
-    <figcaption>
-      <span><span class="key"><span class="dot" style="background:var(--li)"></span>Li⁺</span>&nbsp;&nbsp;<span class="key"><span class="dot" style="background:var(--na)"></span>Na⁺</span>&nbsp;&nbsp;hopping between polymer donor sites</span>
-      <span id="clock">t = 0.0 ns</span>
-    </figcaption>
-  </figure>
-
-  <div class="news" id="newsbox">
-    <span class="eyebrow">Latest</span>
-    <ul id="news"></ul>
-  </div>
-
   <nav aria-label="Sections">
     <a href="#research">Research</a><a href="#publications">Publications</a><a href="#academic">Academic</a><a href="#students">Students</a>
   </nav>
 
   <section id="research">
-    <span class="eyebrow">Research</span>
-    <h2>What I work on</h2>
+    <h2>Research</h2>
+    <p>I study how ions move through battery electrolytes and link local coordination chemistry to transport. The aim is electrolyte design rules for safer lithium and sodium batteries.</p>
     <div class="themes">
-      <div class="theme"><h3>Polymer electrolytes</h3><p>How polymer chain length, plasticizers and salt choice control cation solvation and diffusion in PAN, PTMC and related hosts.</p></div>
-      <div class="theme"><h3>Fillers and interfaces</h3><p>Functional inorganic fillers that trap anions and raise the share of current carried by the cation.</p></div>
-      <div class="theme"><h3>Solid ion conductors</h3><p>Doping and defect arrangement in anti-perovskite lithium conductors, from first principles.</p></div>
+      <div class="theme"><h3>Polymer electrolytes</h3><p>How polymer chain length, plasticizers and salt choice control cation solvation and diffusion in PAN, PTMC and related hosts.</p><p><a href="https://doi.org/10.1021/acs.jpcb.6c04366" target="_blank" rel="noopener">J. Phys. Chem. B, 2026</a></p></div>
+      <div class="theme"><h3>Fillers and interfaces</h3><p>Functional inorganic fillers that trap anions and raise the share of current carried by the cation.</p><p><a href="https://doi.org/10.1016/j.commatsci.2026.115128" target="_blank" rel="noopener">Comput. Mater. Sci., 2027</a></p></div>
+      <div class="theme"><h3>Solid ion conductors</h3><p>Doping and defect arrangement in anti-perovskite lithium conductors, from first principles.</p><p><a href="https://doi.org/10.1016/j.nxmate.2026.103348" target="_blank" rel="noopener">Next Materials, 2026</a></p></div>
     </div>
     <p class="tools">Methods: classical MD (OPLS4) · DFT (Quantum ESPRESSO) · RDF, residence-time and MSD analysis</p>
     <p class="collab"><strong>Open to collaboration.</strong> Experimental groups working on polymer or solid electrolytes are welcome to <a href="mailto:alokkumartripathi@ramjas.du.ac.in">write to me</a> for joint simulation studies.</p>
   </section>
 
+  <div class="news" id="newsbox">
+    <h2>Latest</h2>
+    <ul id="news"></ul>
+  </div>
+
   <section id="publications">
-    <span class="eyebrow">Publications</span>
-    <h2>Selected papers</h2>
+    <h2>Publications</h2>
+    <p class="more" id="pubsum"></p>
     <div class="controls">
       <div class="seg" role="group" aria-label="Filter by type">
         <button id="f-all" data-f="all" aria-pressed="true">All</button>
         <button id="f-comp" data-f="comp" aria-pressed="false">Computational</button>
         <button id="f-exp" data-f="exp" aria-pressed="false">Experimental</button>
+        <button id="f-rev" data-f="rev" aria-pressed="false">Reviews</button>
       </div>
-      <input id="q" class="search" type="search" placeholder="Search title or journal" aria-label="Search publications">
+      <input id="q" class="search" type="search" placeholder="Search title, author or journal" aria-label="Search publications">
     </div>
     <span class="count" id="count"></span>
     <ul class="pubs" id="pubs">
       <li class="pub"><span class="yr">2027</span><div class="pb"><span class="pt">From Free Molecules to Grafted Fillers: Covalent Urea Sites for Trapping Anions in Lithium Battery Electrolytes</span><span class="pa">A. K. Tripathi</span><span class="pj"><em>Computational Materials Science</em> 276 (2027) 115128 · <a href="https://doi.org/10.1016/j.commatsci.2026.115128">DOI</a></span></div></li>
-      <li class="pub"><span class="yr">2026</span><div class="pb"><span class="pt">Effect of Polymer Chain Length and Fluoroethylene Carbonate Plasticizer on Lithium-Ion Transport in PAN–LiFSI Solid Polymer Electrolytes: A Molecular Dynamics Study</span><span class="pa">A. K. Tripathi</span><span class="pj"><em>The Journal of Physical Chemistry B</em> (2026)</span></div></li>
-      <li class="pub"><span class="yr">2026</span><div class="pb"><span class="pt">Effect of Mg doping and dopant-vacancy arrangement on the structural stability, electronic structure, and Li-ion migration of anti-perovskite Li₃ClO: A first-principles study</span><span class="pa">A. K. Tripathi</span><span class="pj"><em>Next Materials</em> 13 (2026) 103348</span></div></li>
+      <li class="pub"><span class="yr">2026</span><div class="pb"><span class="pt">Effect of Polymer Chain Length and Fluoroethylene Carbonate Plasticizer on Lithium-Ion Transport in PAN–LiFSI Solid Polymer Electrolytes: A Molecular Dynamics Study</span><span class="pa">A. K. Tripathi</span><span class="pj"><em>The Journal of Physical Chemistry B</em> 130 (2026) 11333–11345 · <a href="https://doi.org/10.1021/acs.jpcb.6c04366">DOI</a></span></div></li>
+      <li class="pub"><span class="yr">2026</span><div class="pb"><span class="pt">Effect of Mg doping and dopant-vacancy arrangement on the structural stability, electronic structure, and Li-ion migration of anti-perovskite Li₃ClO: A first-principles study</span><span class="pa">A. K. Tripathi</span><span class="pj"><em>Next Materials</em> 13 (2026) 103348 · <a href="https://doi.org/10.1016/j.nxmate.2026.103348">DOI</a></span></div></li>
     </ul>
+    <button class="showall" id="showall" hidden></button>
     <p class="more">Full list with citation counts on <a href="https://scholar.google.com/citations?user=6AO-iisAAAAJ" target="_blank" rel="noopener">Google Scholar</a>.</p>
   </section>
 
   <section id="academic">
-    <span class="eyebrow">Academic</span>
     <h2>Background and teaching</h2>
     <div class="cv">
       <div>
@@ -199,34 +208,42 @@ footer{font-size:.82rem;color:var(--muted);border-top:1px solid var(--line);padd
         <dl>
           <div><dt>Assistant Professor of Physics</dt><dd>Ramjas College, University of Delhi · since January 2023</dd></div>
           <div><dt>National Post-Doctoral Fellow (SERB)</dt><dd>Department of Physics and Astrophysics, University of Delhi · April 2019 – September 2021</dd></div>
-          <div><dt>PhD in Physics</dt><dd>Banaras Hindu University, Varanasi · November 2018<br>Supervisor: Prof. Rajendra Kumar Singh</dd></div>
+          <div><dt>PhD in Physics</dt><dd>Banaras Hindu University, Varanasi · November 2018<br>Thesis: <em>Studies on ionogels for application in rechargeable lithium metal battery</em><br>Supervisor: Prof. Rajendra Kumar Singh</dd></div>
           <div><dt>CSIR-UGC NET (JRF)</dt><dd>Junior Research Fellowship, Physical Sciences</dd></div>
         </dl>
       </div>
       <div>
         <h3 style="font-size:1.05rem">Teaching</h3>
         <dl>
-          <div><dt>Programmes</dt><dd>B.Sc. (Hons) Physics and B.Sc. Physical Science, University of Delhi</dd></div>
-          <div><dt>Theory courses</dt><dd>Heat and Thermodynamics · Thermal Physics · Solid State Physics · Mechanics · Introduction to Electronics · Nanoscience and Nanotechnology</dd></div>
-          <div><dt>Laboratory courses</dt><dd>Modern Physics · Waves and Optics · Thermal Physics · Digital Electronics · Mathematical Physics · Research Methodology, along with labs of the theory courses above</dd></div>
-          <div><dt>Skill and value-addition courses</dt><dd>SEC: Basic IT Tools · VAC: Digital Empowerment, Science and Society</dd></div>
-          <div><dt>Dissertation supervision</dt><dd>B.Sc. research projects in computational physics</dd></div>
+          <div><dt>Programmes</dt><dd>B.Sc. (Hons) Physics · B.Sc. Physical Science, University of Delhi</dd></div>
+          <div><dt>Theory courses</dt><dd data-az>Heat and Thermodynamics · Introduction to Electronics · Mechanics · Nanoscience and Nanotechnology · Solid State Physics · Thermal Physics</dd></div>
+          <div><dt>Laboratory courses</dt><dd data-az>Digital Electronics · Electricity and Magnetism · Heat and Thermodynamics · Introduction to Electronics · Linear and Digital Integrated Circuits · Mathematical Physics · Mechanics · Modern Physics · Nanoscience and Nanotechnology · Research Methodology · Solid State Physics · Thermal Physics · Waves and Optics</dd></div>
+          <div><dt>Skill and value-addition courses</dt><dd>SEC: <span data-az>Basic IT Tools</span><br>VAC: <span data-az>Digital Empowerment · Science and Society</span></dd></div>
+          <div><dt>Dissertation supervision</dt><dd>B.Sc. (Hons) Physics, as supervisor and co-supervisor · <a href="#dissertations">see students</a></dd></div>
         </dl>
       </div>
     </div>
   </section>
 
   <section id="students">
-    <span class="eyebrow">Students</span>
+    <h2>Students</h2>
     <div class="note">
-      <h2 style="font-size:1.2rem">B.Sc. dissertation projects</h2>
+      <h3 style="font-size:1.05rem">B.Sc. dissertation projects</h3>
       <p>Ramjas students interested in simulation of battery materials can do a dissertation project with me. You will learn to set up and analyse molecular simulations of electrolytes. Some Python helps; curiosity matters more. Meet me in the Physics Department or <a href="mailto:alokkumartripathi@ramjas.du.ac.in">email me</a>.</p>
     </div>
+    <p class="more" id="disslink"><a href="#dissertations">View dissertation students</a></p>
+  </section>
+
+  <!-- Second page: shown only at #dissertations -->
+  <section id="dissertations">
+    <p class="more"><a href="#students">← Back to main page</a></p>
+    <h2>Dissertation students</h2>
+    <ul class="diss" id="diss"></ul>
   </section>
 
   <footer>
     <span>Department of Physics, Ramjas College, University of Delhi, Delhi 110007 · <a href="mailto:alokkumartripathi@ramjas.du.ac.in">alokkumartripathi@ramjas.du.ac.in</a></span>
-    <span>Updated October 2026</span>
+    <span>Updated December 2026</span>
   </footer>
 </div>
 <div class="toast" id="toast" hidden></div>
@@ -242,47 +259,103 @@ const SHEET_ID="1xPkjg1tFZHQUb62bAAJBC2UMR19p2HWKn0_7bRomoOg";
 /* Backup copy, used only if the Sheet cannot be reached */
 let NEWS=[
  {d:"2026-10-10",t:"Paper on urea-grafted silica fillers published in Computational Materials Science",l:"https://doi.org/10.1016/j.commatsci.2026.115128"},
- {d:"2026-10-03",t:"Molecular dynamics study of PAN–LiFSI–FEC electrolytes published in The Journal of Physical Chemistry B",l:""},
- {d:"2026-08-26",t:"First-principles study of Mg-doped Li₃ClO accepted in Next Materials",l:""}
+ {d:"2026-10-03",t:"Molecular dynamics study of PAN–LiFSI–FEC electrolytes published in The Journal of Physical Chemistry B",l:"https://doi.org/10.1021/acs.jpcb.6c04366"},
+ {d:"2026-08-26",t:"First-principles study of Mg-doped Li₃ClO accepted in Next Materials",l:"https://doi.org/10.1016/j.nxmate.2026.103348"}
 ];
 let PUBS=[
- {y:2027,type:"comp",t:"From Free Molecules to Grafted Fillers: Covalent Urea Sites for Trapping Anions in Lithium Battery Electrolytes",
-  a:"A. K. Tripathi",j:"Computational Materials Science",v:"276 (2027) 115128",doi:"10.1016/j.commatsci.2026.115128",
-  s:"Urea groups grafted on silica filler particles bind the electrolyte anion, so a larger share of the current is carried by Li⁺. Studied with molecular dynamics and DFT in a PTMC–LiFSI electrolyte."},
- {y:2026,type:"comp",t:"Effect of Polymer Chain Length and Fluoroethylene Carbonate Plasticizer on Lithium-Ion Transport in PAN–LiFSI Solid Polymer Electrolytes: A Molecular Dynamics Study",
-  a:"A. K. Tripathi",j:"The Journal of Physical Chemistry B",v:"(2026)",doi:"",
-  s:"Longer PAN chains slow Li⁺ by caging it among nitrile groups. FEC stays outside the first solvation shell but loosens Li⁺–polymer binding, which speeds up diffusion."},
- {y:2026,type:"comp",t:"Effect of Mg doping and dopant-vacancy arrangement on the structural stability, electronic structure, and Li-ion migration of anti-perovskite Li₃ClO: A first-principles study",
-  a:"A. K. Tripathi",j:"Next Materials",v:"13 (2026) 103348",doi:"",
-  s:"First-principles study of how Mg doping and the placement of the vacancies it creates change the stability and Li-ion migration of the solid conductor Li₃ClO."},
- {y:2018,type:"exp",t:"Electrochemical study of ionic liquid based polymer electrolyte with graphene oxide coated LiFePO₄ cathode for Li-battery",
-  a:"H. Gupta, Shalu, L. Balo, V. K. Singh, S. K. Singh, A. K. Tripathi, Y. L. Verma, R. K. Singh",j:"Solid State Ionics",v:"320 (2018) 186"},
- {y:2017,type:"exp",t:"Effect of temperature on electrochemical performance of ionic liquid based polymer electrolyte with Li/LiFePO₄ electrodes",
-  a:"H. Gupta, Shalu, L. Balo, V. K. Singh, S. K. Singh, A. K. Tripathi, Y. L. Verma, R. K. Singh",j:"Solid State Ionics",v:"309 (2017) 192"},
- {y:2016,type:"exp",t:"Ionic Liquid Based Polymer Gel Electrolyte Membranes for Lithium Ion Rechargeable Batteries",
-  a:"Shalu, L. Balo, H. Gupta, V. K. Singh, S. K. Singh, A. K. Tripathi, Y. L. Verma, R. K. Singh",j:"ECS Transactions",v:"73 (2016) 183"}
+ {"y": 2027, "type": "comp", "t": "From Free Molecules to Grafted Fillers: Covalent Urea Sites for Trapping Anions in Lithium Battery Electrolytes", "a": "A. K. Tripathi", "j": "Computational Materials Science", "v": "276 (2027) 115128", "doi": "10.1016/j.commatsci.2026.115128", "s": "Urea groups grafted on silica filler particles bind the electrolyte anion, so a larger share of the current is carried by Li⁺. Studied with molecular dynamics and DFT in a PTMC–LiFSI electrolyte."},
+ {"y": 2026, "type": "comp", "t": "Effect of Polymer Chain Length and Fluoroethylene Carbonate Plasticizer on Lithium-Ion Transport in PAN–LiFSI Solid Polymer Electrolytes: A Molecular Dynamics Study", "a": "A. K. Tripathi", "j": "The Journal of Physical Chemistry B", "v": "130 (2026) 11333–11345", "doi": "10.1021/acs.jpcb.6c04366", "s": "Longer PAN chains slow Li⁺ by caging it among nitrile groups. FEC stays outside the first solvation shell but loosens Li⁺–polymer binding, which speeds up diffusion."},
+ {"y": 2026, "type": "comp", "t": "Effect of Mg doping and dopant-vacancy arrangement on the structural stability, electronic structure, and Li-ion migration of anti-perovskite Li3ClO: A first-principles study", "a": "A. K. Tripathi", "j": "Next Materials", "v": "13 (2026) 103348", "doi": "10.1016/j.nxmate.2026.103348", "s": "First-principles study of how Mg doping and the placement of the vacancies it creates change the stability and Li-ion migration of the solid conductor Li₃ClO."},
+ {"y": 2024, "type": "exp", "t": "Influence of La3+ doping on structural and optical properties of SrCeO3 perovskite", "a": "D. K. Yadav, P. Kumar, A. K. Tripathi, R. S. Yadav, G. Nirala, S. Yadav, A. K. Yadav, S. Yadav", "j": "Physica Scripta", "v": "99 (2024) 115935", "doi": "10.1088/1402-4896/ad804c", "s": ""},
+ {"y": 2021, "type": "exp", "t": "Dead Ashoka (Saraca asoca) leaves–derived porous activated carbons and flexible iongel polymer electrolyte for high-energy-density electric double-layer capacitors", "a": "A. K. Tripathi, S. Murugavel, R. K. Singh", "j": "Materials Today Sustainability", "v": "11–12 (2021) 100062", "doi": "10.1016/j.mtsust.2021.100062", "s": ""},
+ {"y": 2021, "type": "review", "t": "Ionic liquid-based solid electrolytes (ionogels) for application in rechargeable lithium battery", "a": "A. K. Tripathi", "j": "Materials Today Energy", "v": "20 (2021) 100643", "doi": "10.1016/j.mtener.2021.100643", "s": ""},
+ {"y": 2019, "type": "exp", "t": "Development of gel polymer electrolyte based on LiTFSI and EMIMFSI for application in rechargeable lithium metal battery with GO-LFP and NCA cathodes", "a": "L. Balo, H. Gupta, S. K. Singh, V. K. Singh, A. K. Tripathi, N. Srivastava, R. K. Tiwari, R. Mishra, D. Meghnani, R. K. Singh", "j": "Journal of Solid State Electrochemistry", "v": "23 (2019) 2507-2518", "doi": "10.1007/s10008-019-04321-6", "s": ""},
+ {"y": 2019, "type": "chapter", "t": "Application of Ionic Liquids as a Green Material in Electrochemical Devices", "a": "A. K. Tripathi, R. K. Singh", "j": "Industrial Applications of Green Solvents – Vol. II, Materials Research Forum", "v": "pp. 106–147 (2019)", "doi": "10.21741/9781644900314-6", "s": ""},
+ {"y": 2018, "type": "exp", "t": "Development of Polymer Electrolyte and Cathode Material for Li-Batteries", "a": "H. Gupta, S. K. Singh, V. K. Singh, A. K. Tripathi, N. Srivastava, R. K. Tiwari, R. Mishra, D. Meghnani, R. K. Singh", "j": "Journal of The Electrochemical Society", "v": "166 (2018) A5187-A5192", "doi": "10.1149/2.0331903jes", "s": ""},
+ {"y": 2018, "type": "exp", "t": "Improved electrochemical performance of EMIMFSI ionic liquid based gel polymer electrolyte with temperature for rechargeable lithium battery", "a": "S. K. Singh, Shalu, L. Balo, H. Gupta, V. K. Singh, A. K. Tripathi, Y. L. Verma, R. K. Singh", "j": "Energy", "v": "150 (2018) 890–900", "doi": "10.1016/j.energy.2018.03.024", "s": ""},
+ {"y": 2018, "type": "exp", "t": "Electrochemical characterization of ionic liquid based gel polymer electrolyte for lithium battery application", "a": "S. K. Singh, H. Gupta, L. Balo, Shalu, V. K. Singh, A. K. Tripathi, Y. L. Verma, R. K. Singh", "j": "Ionics", "v": "24 (2018) 1895–1906", "doi": "10.1007/s11581-018-2458-x", "s": ""},
+ {"y": 2018, "type": "exp", "t": "Electrochemical investigations of Na0.7CoO2 cathode with PEO-NaTFSI-BMIMTFSI electrolyte as promising material for Na-rechargeable battery", "a": "V. K. Singh, S. K. Singh, H. Gupta, Shalu, L. Balo, A. K. Tripathi, Y. L. Verma, R. K. Singh", "j": "Journal of Solid State Electrochemistry", "v": "22 (2018) 1909–1919", "doi": "10.1007/s10008-018-3891-5", "s": ""},
+ {"y": 2018, "type": "exp", "t": "Electrochemical study of ionic liquid based polymer electrolyte with graphene oxide coated LiFePO4 cathode for Li battery", "a": "H. Gupta, Shalu, L. Balo, V. K. Singh, S. K. Singh, A. K. Tripathi, Y. L. Verma, R. K. Singh", "j": "Solid State Ionics", "v": "320 (2018) 186–192", "doi": "10.1016/j.ssi.2018.03.008", "s": ""},
+ {"y": 2018, "type": "exp", "t": "Lithium salt assisted enhanced performance of supercapacitor based on quasi solid-state electrolyte", "a": "A. K. Tripathi, R. K. Singh", "j": "Journal of Saudi Chemical Society", "v": "22 (2018) 838–845", "doi": "10.1016/j.jscs.2018.01.006", "s": ""},
+ {"y": 2018, "type": "both", "t": "Immobilization induced molecular compression of ionic liquid in ordered mesoporous matrix", "a": "A. K. Tripathi, R. K. Singh", "j": "Journal of Physics D: Applied Physics", "v": "51 (2018) 075301", "doi": "10.1088/1361-6463/aaa56c", "s": ""},
+ {"y": 2018, "type": "exp", "t": "Development of ionic liquid and lithium salt immobilized MCM-41 quasi solid-liquid electrolytes for lithium batteries", "a": "A. K. Tripathi, R. K. Singh", "j": "Journal of Energy Storage", "v": "15 (2018) 283–291", "doi": "10.1016/j.est.2017.12.008", "s": ""},
+ {"y": 2017, "type": "exp", "t": "Effect of temperature on electrochemical performance of ionic liquid based polymer electrolyte with Li/LiFePO4 electrodes", "a": "H. Gupta, Shalu, L. Balo, V. K. Singh, S. K. Singh, A. K. Tripathi, Y. L. Verma, R. K. Singh", "j": "Solid State Ionics", "v": "309 (2017) 192–199", "doi": "10.1016/j.ssi.2017.07.019", "s": ""},
+ {"y": 2017, "type": "exp", "t": "Quasi solid-state electrolytes based on ionic liquid (IL) and ordered mesoporous matrix MCM-41 for supercapacitor application", "a": "A. K. Tripathi, Y. L. Verma, Shalu, V. K. Singh, L. Balo, H. Gupta, S. K. Singh, R. K. Singh", "j": "Journal of Solid State Electrochemistry", "v": "21 (2017) 3365–3371", "doi": "10.1007/s10008-017-3685-1", "s": ""},
+ {"y": 2017, "type": "exp", "t": "Preparation and properties of titania based ionogels synthesized using ionic liquid 1-ethyl-3-methyl imidazolium thiocyanate", "a": "Y. L. Verma, A. K. Tripathi, Shalu, V. K. Singh, L. Balo, H. Gupta, S. K. Singh, R. K. Singh", "j": "Materials Science and Engineering B", "v": "220 (2017) 37–43", "doi": "10.1016/j.mseb.2017.03.010", "s": ""},
+ {"y": 2016, "type": "exp", "t": "Interface and core relaxation dynamics of IL molecules in nanopores of ordered mesoporous MCM-41: a dielectric spectroscopy study", "a": "A. K. Tripathi, R. K. Singh", "j": "RSC Advances", "v": "6 (2016) 45147–45157", "doi": "10.1039/c6ra04212k", "s": ""},
+ {"y": 2016, "type": "exp", "t": "Ionic Liquid Based Polymer Gel Electrolyte Membranes for Lithium Ion Rechargeable Batteries", "a": "Shalu, L. Balo, H. Gupta, V. K. Singh, S. K. Singh, A. K. Tripathi, Y. L. Verma, R. K. Singh", "j": "ECS Transactions", "v": "73 (2016) 183–189", "doi": "10.1149/07301.0183ecst", "s": ""},
+ {"y": 2015, "type": "both", "t": "Thermal, electrical and structural studies on ionic liquid confined in ordered mesoporous MCM-41", "a": "A. K. Tripathi, Y. L. Verma, R. K. Singh", "j": "Journal of Materials Chemistry A", "v": "3 (2015) 23809–23820", "doi": "10.1039/c5ta05090a", "s": ""},
+ {"y": 2015, "type": "exp", "t": "Studies on structural, thermal and AC conductivity scaling of PEO-LiPF6 polymer electrolyte with added ionic liquid [BMIMPF6]", "a": "S. K. Chaurasia, A. L. Saroj, Shalu, S. K. Singh, A. K. Tripathi, A. K. Gupta, Y. L. Verma, R. K. Singh", "j": "AIP Advances", "v": "5 (2015) 077178", "doi": "10.1063/1.4927768", "s": ""},
+ {"y": 2015, "type": "exp", "t": "Role of ionic liquid [BMIMPF6] in modifying the crystallization kinetics behavior of polymer electrolyte PEO-LiClO4", "a": "S. K. Chaurasia, Shalu, A. K. Gupta, Y. L. Verma, S. K. Singh, A. K. Tripathi, A. L. Saroj, R. K. Singh", "j": "RSC Advances", "v": "5 (2015) 8263–8277", "doi": "10.1039/C4RA12951B", "s": ""}
 ];
+/* Completed dissertations. This built-in copy is shown until a "Dissertations" tab with rows exists in the Sheet.
+   Tab columns: year | status | title | students | programme | role | with | summary | link */
+let DISS=[
+ {y:"2026–27",c:"Current",t:"",st:"Akshita Sharma",pr:"B.Sc. (Hons) Physics",ro:"Co-supervisor",w:"Prof. Jagjeevan Ram",s:"",l:""},
+ {y:"2026–27",c:"Current",t:"",st:"Harshit Kumar Chauhan",pr:"B.Sc. (Hons) Physics",ro:"Co-supervisor",w:"Prof. Jagjeevan Ram",s:"",l:""},
+ {y:"2025–26",t:"",st:"Narendra Dhayal",pr:"B.Sc. (Hons) Physics",ro:"Co-supervisor",w:"Prof. Jagjeevan Ram",s:"",l:""},
+ {y:"2022–23",t:"",st:"Nikhil Philip Mathew",pr:"B.Sc. (Hons) Physics",ro:"Supervisor",w:"",s:"",l:""}
+];
+function renderDiss(){
+  const items=[...DISS].sort((a,b)=>(parseInt(b.y)||0)-(parseInt(a.y)||0)||a.st.localeCompare(b.st));
+  document.getElementById("disslink").hidden=!items.length;
+  document.getElementById("diss").innerHTML=items.map(d=>`<li><span class="yr">${esc(d.y)}</span><div>
+    <span class="pt">${esc(d.st)}</span>
+    ${d.t?`<span>${esc(d.t)}</span>`:""}
+    <span class="dm">${esc(d.pr)}${d.c?" · "+esc(d.c):""}</span>
+    ${d.s?`<span class="dm">${esc(d.s)}</span>`:""}
+    <span class="dm"><b style="font-weight:500;color:var(--ink)">${esc(d.ro)}</b>${d.w?" with "+esc(d.w):""}</span>
+    ${/^https:\/\//.test(d.l)?`<a href="${esc(d.l)}" target="_blank" rel="noopener" style="font-size:.84rem">View</a>`:""}
+  </div></li>`).join("");
+}
+async function loadDiss(){
+  try{
+    /* a missing tab returns the first tab instead, which has no Students column */
+    const d=(await loadTab("Dissertations")).filter(r=>r.students);
+    if(d.length){DISS=d.map(r=>({y:r.year||"",c:r.status||"",t:r.title||"",st:r.students,pr:r.programme||"",s:r.summary||"",l:r.link||"",
+      ro:/co/i.test(r.role||"")?"Co-supervisor":"Supervisor",w:r.with||""}));renderDiss()}
+  }catch(e){/* keep the built-in copy */}
+}
+
+/* Built-in details fill gaps when a Sheet row has no page number, a shortened author list or only "Experimental" for a review or chapter */
+const BASE=new Map(PUBS.map(p=>[p.doi.toLowerCase(),p]));
+function fill(p){const b=BASE.get((p.doi||"").toLowerCase());if(!b)return p;
+  if(!p.v||/^\d+ \(\d{4}\)$/.test(p.v)||/^\(?\d{4}\)?$/.test(p.v))p.v=b.v;
+  if(!p.a||/et al/i.test(p.a))p.a=b.a;
+  if(b.type==="review"||b.type==="chapter"){p.type=b.type;p.t=p.t.replace(/ \(book chapter\)$/i,"")}
+  return p}
+const LABEL={comp:"Computational",exp:"Experimental",both:"Experimental + DFT",review:"Review",chapter:"Book chapter"};
+const FIRST=8;let openAll=false;
+/* chemical formulas: subscripts and charges */
+const chem=s=>esc(s).replace(/Na0\.7CoO2/g,"Na<sub>0.7</sub>CoO<sub>2</sub>").replace(/Li3ClO/g,"Li<sub>3</sub>ClO").replace(/LiFePO4/g,"LiFePO<sub>4</sub>")
+  .replace(/SrCeO3/g,"SrCeO<sub>3</sub>").replace(/LiClO4/g,"LiClO<sub>4</sub>").replace(/PF6/g,"PF<sub>6</sub>").replace(/La3\+/g,"La<sup>3+</sup>");
+const me=s=>esc(s).replace(/A\. K\. Tripathi/g,"<b>A. K. Tripathi</b>");
 let filter="all";
 try{const s=localStorage.getItem("pubFilter");if(s)filter=s}catch(e){}
 const list=document.getElementById("pubs"),q=document.getElementById("q"),count=document.getElementById("count");
-const esc=s=>s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const esc=s=>String(s==null?"":s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const cite=p=>`${p.a}, ${p.t}, ${p.j} ${p.v}${p.doi?", https://doi.org/"+p.doi:""}.`;
 function render(){
   const term=q.value.trim().toLowerCase();
-  const inF=p=>filter==="all"||p.type===filter||(p.type==="both"&&(filter==="comp"||filter==="exp"));
-  const rows=PUBS.filter(p=>inF(p)&&(!term||(p.t+" "+p.j).toLowerCase().includes(term)));
-  list.innerHTML=rows.length?rows.map((p,i)=>`<li class="pub"><span class="yr">${p.y}</span><div class="pb">
-    <span class="tag ${p.type}">${p.type==="comp"?"Computational":p.type==="both"?"Experimental + DFT":"Experimental"}</span>
-    <span class="pt">${esc(p.t)}</span><span class="pa">${esc(p.a)}</span>
+  const inF=p=>filter==="all"||p.type===filter||(p.type==="both"&&(filter==="comp"||filter==="exp"))||(filter==="rev"&&(p.type==="review"||p.type==="chapter"));
+  const rows=PUBS.filter(p=>inF(p)&&(!term||(p.t+" "+p.a+" "+p.j+" "+p.y).toLowerCase().includes(term)));
+  const cut=!openAll&&filter==="all"&&!term&&rows.length>FIRST;
+  list.innerHTML=rows.length?(cut?rows.slice(0,FIRST):rows).map((p,i)=>`<li class="pub"><span class="yr">${p.y}</span><div class="pb">
+    <span class="tag ${p.type}">${LABEL[p.type]||"Experimental"}</span>
+    <span class="pt">${chem(p.t)}</span><span class="pa">${me(p.a)}</span>
     <span class="pj"><em>${esc(p.j)}</em> ${esc(p.v)}</span>
     <p class="sum" id="sum-${PUBS.indexOf(p)}" hidden>${esc(p.s||"")}</p>
     <div class="acts">${p.s?`<button data-sum="${PUBS.indexOf(p)}" aria-expanded="false">Summary</button>`:""}${p.doi?`<a href="https://doi.org/${esc(p.doi)}" target="_blank" rel="noopener">DOI ${esc(p.doi)}</a>`:""}<button data-i="${PUBS.indexOf(p)}">Copy citation</button></div>
   </div></li>`).join(""):`<li class="empty">No papers match that search.</li>`;
-  count.textContent=`${rows.length} of ${PUBS.length} papers`;
+  count.textContent=cut?`Showing the latest ${FIRST} of ${PUBS.length}`:`${rows.length} of ${PUBS.length} publications`;
+  const sa=document.getElementById("showall");sa.hidden=!cut;sa.textContent=`Show all ${PUBS.length} publications`;
+  const lead=PUBS.filter(p=>/^A\. K\. Tripathi/.test(p.a)).length,solo=PUBS.filter(p=>p.a.trim()==="A. K. Tripathi").length;
+  document.getElementById("pubsum").textContent=`${PUBS.length} publications since 2015, ${lead} as first author, including ${solo} as sole author.`;
   document.querySelectorAll(".seg button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.f===filter));
 }
 document.querySelector(".seg").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;filter=b.dataset.f;try{localStorage.setItem("pubFilter",filter)}catch(e){}render()});
 q.addEventListener("input",render);
+document.getElementById("showall").addEventListener("click",()=>{openAll=true;render()});
 const toast=document.getElementById("toast");let tt;
 function show(m){toast.textContent=m;toast.hidden=false;clearTimeout(tt);tt=setTimeout(()=>toast.hidden=true,1800)}
 list.addEventListener("click",e=>{const sb=e.target.closest("button[data-sum]");
@@ -297,7 +370,7 @@ function renderNews(){
   const items=NEWS.filter(n=>n.t).sort((a,b)=>String(b.d).localeCompare(String(a.d))).slice(0,3);
   box.hidden=!items.length;
   const fmt=d=>{const m=/^(\d{4})-(\d{2})/.exec(d);return m?["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][+m[2]-1]+" "+m[1]:d};
-  ul.innerHTML=items.map(n=>`<li><span class="nd">${esc(fmt(String(n.d)))}</span><span>${esc(n.t)}${n.l?` · <a href="${esc(n.l)}" target="_blank" rel="noopener">Read</a>`:""}</span></li>`).join("");
+  ul.innerHTML=items.map(n=>`<li><span class="nd">${esc(fmt(String(n.d)))}</span><span>${chem(n.t)}${n.l?` · <a href="${esc(n.l)}" target="_blank" rel="noopener">Read</a>`:""}</span></li>`).join("");
 }
 
 /* CSV parser that handles quoted cells with commas and line breaks */
@@ -321,51 +394,29 @@ async function loadSheet(){
     const pubs=p.filter(r=>r.title).map(r=>({y:parseInt(r.year)||"",type:(/exp/i.test(r.type)&&/dft|theo|comp/i.test(r.type))?"both":/exp/i.test(r.type)?"exp":"comp",t:r.title,a:r.authors,
       j:r.journal,v:r["volume/pages"]||"",doi:(r.doi||"").replace(/^https?:\/\/(dx\.)?doi\.org\//,""),s:r.summary}))
       .sort((a,b)=>(b.y||0)-(a.y||0));
-    if(pubs.length){PUBS=pubs;render()}
+    if(pubs.length){PUBS=pubs.map(fill);render()}
     NEWS=n.map(r=>({d:r.date,t:r.text,l:r.link}));renderNews();
   }catch(e){/* Sheet not reachable: backup copy stays on screen */}
 }
-render();renderNews();loadSheet();
+render();renderNews();renderDiss();loadSheet();loadDiss();
+
+/* Course lists: write names in any order between " · "; the page always shows them alphabetically */
+document.querySelectorAll("[data-az]").forEach(e=>{e.textContent=e.textContent.split("·").map(s=>s.trim()).filter(Boolean).sort((a,b)=>a.localeCompare(b,"en",{sensitivity:"base"})).join(" · ")});
+
+/* second page: #dissertations opens the student list on its own */
+let wasSub=false;
+function route(){
+  const sub=location.hash==="#dissertations";document.body.classList.toggle("sub",sub);
+  if(sub)scrollTo(0,0);else if(wasSub){const t=document.getElementById(location.hash.slice(1));t?t.scrollIntoView():scrollTo(0,0)}
+  wasSub=sub;
+}
+addEventListener("hashchange",route);route();
 
 /* nav highlight */
 const links=[...document.querySelectorAll("nav a")];
 const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting)links.forEach(a=>a.classList.toggle("on",a.getAttribute("href")==="#"+en.target.id))}),{rootMargin:"-40% 0px -55% 0px"});
 document.querySelectorAll("section[id]").forEach(s=>io.observe(s));
 
-/* MD-style canvas: three polymer chains with donor sites; cations rattle at a site and occasionally hop */
-(function(){
-  const cv=document.getElementById("md"),ctx=cv.getContext("2d"),clock=document.getElementById("clock");
-  const reduce=matchMedia("(prefers-reduced-motion: reduce)").matches;
-  let W,H,sites=[],ions=[],t=0;
-  const css=n=>getComputedStyle(document.documentElement).getPropertyValue(n).trim();
-  function build(){
-    const r=cv.getBoundingClientRect(),d=devicePixelRatio||1;W=r.width;H=r.height;cv.width=W*d;cv.height=H*d;ctx.setTransform(d,0,0,d,0,0);
-    sites=[];const chains=3,n=Math.max(8,Math.round(W/46));
-    for(let c=0;c<chains;c++){const y0=H*(c+1)/(chains+1);const ph=c*1.7;
-      for(let k=0;k<n;k++){const x=(k+.5)*W/n;sites.push({x,y:y0+Math.sin(k*.9+ph)*11,c,k})}}
-    const count=Math.max(5,Math.round(W/70));ions=[];
-    for(let i=0;i<count;i++){const s=Math.floor(Math.random()*sites.length);ions.push({s,from:s,p:1,na:i%3===2,ph:Math.random()*6})}
-  }
-  function step(){
-    t+=1;
-    ions.forEach(o=>{if(o.p<1){o.p=Math.min(1,o.p+0.035)}else if(Math.random()<0.006){
-      const cur=sites[o.s];const near=sites.map((s,i)=>[i,Math.hypot(s.x-cur.x,s.y-cur.y)]).filter(a=>a[0]!==o.s&&a[1]<90).sort((a,b)=>a[1]-b[1]);
-      if(near.length){o.from=o.s;o.s=near[Math.floor(Math.random()*Math.min(4,near.length))][0];o.p=0}}});
-  }
-  function draw(){
-    ctx.clearRect(0,0,W,H);const line=css("--line"),mut=css("--muted");
-    for(let c=0;c<3;c++){const ss=sites.filter(s=>s.c===c);ctx.beginPath();ss.forEach((s,i)=>i?ctx.lineTo(s.x,s.y):ctx.moveTo(s.x,s.y));ctx.strokeStyle=line;ctx.lineWidth=3;ctx.stroke();
-      ss.forEach(s=>{ctx.beginPath();ctx.arc(s.x,s.y,2.6,0,7);ctx.fillStyle=mut;ctx.fill()})}
-    ions.forEach(o=>{const a=sites[o.from],b=sites[o.s],e=o.p<.5?2*o.p*o.p:1-Math.pow(-2*o.p+2,2)/2;
-      const jit=o.p>=1?3:0;const x=a.x+(b.x-a.x)*e+Math.sin(t*.21+o.ph)*jit,y=a.y+(b.y-a.y)*e-7+Math.cos(t*.17+o.ph)*jit;
-      ctx.beginPath();ctx.arc(x,y,o.na?6:4.5,0,7);ctx.fillStyle=o.na?css("--na"):css("--li");ctx.fill()});
-    clock.textContent=`t = ${(t*0.002).toFixed(1)} ns`;
-  }
-  function loop(){step();draw();requestAnimationFrame(loop)}
-  build();
-  if(reduce){for(let i=0;i<400;i++)step();draw()}else loop();
-  let rt;addEventListener("resize",()=>{clearTimeout(rt);rt=setTimeout(()=>{build();draw()},150)});
-})();
 </script>
 
 <script data-goatcounter="https://alok-kumar-tripathi.goatcounter.com/count" async src="//gc.zgo.at/count.js"></script>
